@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel: music player for Android</title><link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Outfit;src:url(Outfit-Bold.woff);font-weight:700}
+@font-face{font-family:Inter;src:url(Inter-Regular.woff)}
+:root{--bg:#0f0e0e;--surface:#181615;--line:#2b2724;--text:#efeae3;--dim:#a39c92;--amber:#E8A33D}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Inter,sans-serif}
+main,header,footer{max-width:1040px;margin:auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding-top:24px;font:700 22px Outfit,sans-serif}
+header img{width:40px}
+h1,h2,h3{font-family:Outfit,sans-serif;line-height:1.1;margin:0 0 16px}
+h1{font-size:clamp(44px,7vw,76px)}h2{font-size:34px}h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 20px;color:var(--dim)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:64px 0}
+.btn{display:inline-block;background:var(--amber);color:var(--bg);padding:16px 30px;border-radius:40px;font-weight:700;text-decoration:none}
+a{color:var(--amber)}a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.record{aspect-ratio:1;width:100%;max-width:380px;margin:auto;border-radius:50%;display:grid;place-items:center;background:repeating-radial-gradient(circle,#1d1a18 0 3px,#121010 3px 7px);border:1px solid var(--line)}
+.record div{width:38%;aspect-ratio:1;border-radius:50%;background:var(--amber);display:grid;place-items:center}
+.record img{width:70%}
+section{border-top:1px solid var(--line);padding:56px 0}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 48px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.shot{width:100%;border-radius:28px;border:1px solid var(--line)}
+ol{color:var(--dim);padding-left:22px}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--dim);font-size:14px}
+@media(max-width:700px){.hero,.cols{grid-template-columns:1fr}.hero{padding:40px 0}.shots{display:flex;overflow-x:auto}.shot{flex:0 0 68%;align-self:start}}
+nav{margin-left:auto;display:flex;gap:20px;font:16px Inter,sans-serif}
+form{max-width:560px}label{display:block;margin:0 0 14px}
+select,textarea,input[type=email]{display:block;width:100%;padding:12px;margin-top:6px;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:12px;font:inherit}
+button{border:0;cursor:pointer;font:700 17px Inter,sans-serif}
+</style></head><body>
+<header><img src="icon.png" alt="">Reel<nav><a href="#feedback">Feedback</a><a href="faq.html">FAQ</a></nav></header>
+<main>
+<div class="hero"><div>
+<h1>Your music, on your phone</h1>
+<p>Reel is an Android player for the songs you already have. Nothing is uploaded, and online extras stay off until you turn them on.</p>
+<a class="btn" href="https://github.com/samuel365-dot/reel-site/releases/latest/download/reel.apk">Download for Android</a>
+</div><div class="record" aria-hidden="true"><div><img src="icon.png" alt=""></div></div></div>
+
+<section><h2>What you can do</h2><div class="cols">
+<div><h3>Follow the lyrics</h3><p>Synced lyrics that scroll with the song, and lines you can share as a card.</p></div>
+<div><h3>Tidy your library</h3><p>Fix tags and covers, clean up titles, and undo if you change your mind.</p></div>
+<div><h3>Share playlists</h3><p>Send a playlist with its songs to a friend, or as a simple list.</p></div>
+<div><h3>Listen your way</h3><p>Cover or vinyl view, mood tags, a sleep timer and accent colors.</p></div>
+</div></section>
+
+<section><h2>A look inside</h2><div class="shots"><img class="shot" src="screenshots/1.jpg" alt="Home screen" loading="lazy"><img class="shot" src="screenshots/2.jpg" alt="Vinyl player" loading="lazy"><img class="shot" src="screenshots/3.jpg" alt="Picked for you" loading="lazy"><img class="shot" src="screenshots/4.jpg" alt="Listening stats" loading="lazy"><img class="shot" src="screenshots/5.jpg" alt="Library health" loading="lazy"><img class="shot" src="screenshots/6.jpg" alt="Reel Wrapped" loading="lazy"></div></section>
+
+<section><h2>How to install</h2><ol>
+<li>Tap “Download for Android” on your phone.</li>
+<li>Open the downloaded file. If Android asks, allow your browser to install apps.</li>
+<li>Open Reel and let it find your music.</li>
+</ol></section>
+
+<section id="privacy"><h2>Privacy</h2>
+<p>Reel keeps your library data on your phone. If you turn on online features, it looks things up on the internet, such as covers, genres and similar artists.</p><p>Feedback you send on this site is delivered to the developer by email through Web3Forms.</p></section>
+<section id="feedback"><h2>Rate Reel or report a problem</h2>
+<p>No account needed. Tell us about a bug, a problem or an idea. It goes straight to the developer.</p>
+<form id="fb">
+<input type="hidden" name="access_key" value="47b61499-fcd0-4adf-aa00-773babecd617">
+<input type="hidden" name="subject" value="Reel website feedback">
+<input type="checkbox" name="botcheck" style="display:none">
+<label>What is it?<select name="type"><option>Rating</option><option>Bug or problem</option><option>Idea</option></select></label>
+<label>Your rating (optional)<select name="rating"><option value="">No rating</option><option>5 stars</option><option>4 stars</option><option>3 stars</option><option>2 stars</option><option>1 star</option></select></label>
+<label>Your message<textarea name="message" rows="5" required placeholder="What happened, or what would you like?"></textarea></label>
+<label>Email, only if you want a reply<input type="email" name="email"></label>
+<button class="btn">Send feedback</button><p id="status" role="status"></p>
+</form></section>
+<script>
+fb.onsubmit=async e=>{e.preventDefault();const b=fb.querySelector('button');b.disabled=true;status_.textContent='Sending…';
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(fb)});const j=await r.json();if(!j.success)throw 0;fb.reset();status_.textContent='Sent. Thank you!'}
+catch{status_.textContent='Your message was not sent. Please try again later.'}b.disabled=false};
+const status_=document.getElementById('status');
+</script>
+</main>
+<footer>Reel for Android, by TIANKO L.</footer>
+</body></html>
